@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties — Jane Smith | Sotheby's International Realty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+
+    <nav class="navbar" id="navbar">
+      <div class="navbar-inner">
+        <a href="index.html" class="agent-name">Jane Smith</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="#">Properties ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="index.html#featured">Featured properties</a></li>
+              <li><a href="sold.html">Previous sales</a></li>
+            </ul>
+          </li>
+          <li><a href="neighborhoods.html">Neighborhoods</a></li>
+          <li><a href="listings.html">Find your next home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="testimonials.html">Client stories</a></li>
+          <li><a href="contact.html">Let's connect</a></li>
+        </ul>
+        <a href="https://www.sothebysrealty.com" target="_blank" class="sir-logo-link">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Sotheby%27s_International_Realty_logo.svg/320px-Sotheby%27s_International_Realty_logo.svg.png"
+            alt="Sotheby's International Realty"
+            class="sir-logo"
+          >
+        </a>
+      </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="listings-header">
+      <p class="section-eyebrow" id="listings-eyebrow">Portfolio</p>
+      <h1 id="listings-title">All Properties</h1>
+    </section>
+
+    <!-- FILTERS + GRID LAYOUT -->
+    <div class="listings-layout">
+
+      <!-- LEFT: Filter sidebar -->
+      <aside class="filters-sidebar">
+
+        <div class="filter-group">
+          <label class="filter-label">Search</label>
+          <input
+            type="text"
+            id="filter-search"
+            class="filter-input"
+            placeholder="Address, city..."
+            oninput="applyFilters()"
+          >
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label">Property type</label>
+          <select id="filter-type" class="filter-input" onchange="applyFilters()">
+            <option value="">All types</option>
+            <option value="Single Family">Single Family</option>
+            <option value="Estate">Estate</option>
+            <option value="Townhouse">Townhouse</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label">Min price</label>
+          <select id="filter-min-price" class="filter-input" onchange="applyFilters()">
+            <option value="0">No minimum</option>
+            <option value="500000">$500,000</option>
+            <option value="1000000">$1,000,000</option>
+            <option value="2000000">$2,000,000</option>
+            <option value="3000000">$3,000,000</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label">Max price</label>
+          <select id="filter-max-price" class="filter-input" onchange="applyFilters()">
+            <option value="999999999">No maximum</option>
+            <option value="1000000">$1,000,000</option>
+            <option value="2000000">$2,000,000</option>
+            <option value="3000000">$3,000,000</option>
+            <option value="5000000">$5,000,000</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label">Min bedrooms</label>
+          <select id="filter-beds" class="filter-input" onchange="applyFilters()">
+            <option value="0">Any</option>
+            <option value="3">3+</option>
+            <option value="4">4+</option>
+            <option value="5">5+</option>
+          </select>
+        </div>
+
+        <button class="filter-reset" onclick="resetFilters()">Reset filters</button>
+
+      </aside>
+
+      <!-- RIGHT: Results -->
+      <div class="listings-results">
+        <p class="results-count" id="results-count"></p>
+        <div class="cards-grid" id="listings-cards"></div>
+        <div class="no-results" id="no-results" style="display:none">
+          <p>No properties match your search.</p>
+          <button class="btn-outline" onclick="resetFilters()">Clear filters</button>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <p class="agent-name-footer">Jane Smith</p>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Sotheby%27s_International_Realty_logo.svg/320px-Sotheby%27s_International_Realty_logo.svg.png"
+            alt="Sotheby's International Realty"
+            class="sir-logo-footer"
+          >
+        </div>
+        <div class="footer-links">
+          <a href="listings.html">Current listings</a>
+          <a href="contact.html">Let's connect</a>
+        </div>
+        <p class="footer-legal">© 2026 Jane Smith, Kurfiss Sotheby's International Realty. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+
+  </body>
+</html>

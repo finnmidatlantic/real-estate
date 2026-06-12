@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jane Smith | Sotheby's International Realty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+
+    <nav class="navbar" id="navbar">
+      <div class="navbar-inner">
+        <a href="index.html" class="agent-name">Jane Smith</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="#">Properties ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="index.html#featured">Featured properties</a></li>
+              <li><a href="sold.html">Previous sales</a></li>
+            </ul>
+          </li>
+          <li><a href="neighborhoods.html">Neighborhoods</a></li>
+          <li><a href="listings.html">Find your next home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="testimonials.html">Client stories</a></li>
+          <li><a href="contact.html">Let's connect</a></li>
+        </ul>
+        <a href="https://www.sothebysrealty.com" target="_blank" class="sir-logo-link">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Sotheby%27s_International_Realty_logo.svg/320px-Sotheby%27s_International_Realty_logo.svg.png"
+            alt="Sotheby's International Realty"
+            class="sir-logo"
+          >
+        </a>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Kurfiss Sotheby's International Realty</p>
+        <h1>Extraordinary Homes.<br>Exceptional Service.</h1>
+        <p class="hero-sub">Discover luxury properties across Philadelphia and Bucks County</p>
+
+        <div class="search-bar">
+          <input type="text" placeholder="City, neighborhood, or address..." id="search-input">
+          <button onclick="handleSearch()">Search</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="stats-bar">
+      <div class="stat">
+        <span class="stat-number">20+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">$200M+</span>
+        <span class="stat-label">In Sales</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">150+</span>
+        <span class="stat-label">Homes Sold</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">5★</span>
+        <span class="stat-label">Client Rating</span>
+      </div>
+    </section>
+
+    <!-- FEATURED LISTINGS -->
+    <section class="featured" id="featured">
+      <div class="section-header">
+        <p class="section-eyebrow">Portfolio</p>
+        <h2>Featured Properties</h2>
+      </div>
+      <div class="cards-grid" id="featured-cards">
+        <!-- Injected by JavaScript -->
+      </div>
+      <div class="section-footer">
+        <a href="listings.html" class="btn-outline">View All Properties</a>
+      </div>
+    </section>
+
+    <!-- ABOUT / AGENT BIO -->
+    <section class="about">
+      <div class="about-image">
+        <div class="agent-photo-placeholder"></div>
+      </div>
+      <div class="about-text">
+        <p class="section-eyebrow">About</p>
+        <h2>Meet Jane Smith</h2>
+        <p>With over two decades of experience in Philadelphia's most sought-after neighborhoods, Jane brings an unparalleled depth of knowledge to every transaction. She combines the global reach of Sotheby's International Realty with intimate local expertise.</p>
+        <a href="contact.html" class="btn-primary">Get In Touch</a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <p class="agent-name-footer">Jane Smith</p>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Sotheby%27s_International_Realty_logo.svg/320px-Sotheby%27s_International_Realty_logo.svg.png"
+            alt="Sotheby's International Realty"
+            class="sir-logo-footer"
+          >
+        </div>
+        <div class="footer-links">
+          <a href="listings.html">Current listings</a>
+          <a href="contact.html">Let's connect</a>
+        </div>
+        <p class="footer-legal">© 2026 Jane Smith, Kurfiss Sotheby's International Realty. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+
+  </body>
+</html>
